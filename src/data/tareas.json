@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "categoria": "Hogar",
+    "data": {
+      "titulo": "Comprar alimentos",
+      "descripcion": "Comprar frutas, verduras y pan en el supermercado."
+    },
+    "completada": false
+  },
+  {
+    "id": 2,
+    "categoria": "Hogar",
+    "data": {
+      "titulo": "Lavar el coche",
+      "descripcion": "Lavar el coche el sábado por la mañana."
+    },
+    "completada": true
+  },
+  {
+    "id": 3,
+    "categoria": "Estudios",
+    "data": {
+      "titulo": "Estudiar para el examen",
+      "descripcion": "Revisar los apuntes y hacer ejercicios prácticos."
+    },
+    "completada": false
+  },
+  {
+    "id": 4,
+    "categoria": "Salud",
+    "data": {
+      "titulo": "Llamar al médico",
+      "descripcion": "Agendar una cita para el chequeo anual."
+    },
+    "completada": false
+  },
+  {
+    "id": 5,
+    "categoria": "Ocio",
+    "data": {
+      "titulo": "Pasear al perro",
+      "descripcion": "Llevar al perro al parque por la tarde."
+    },
+    "completada": true
+  }
+]
